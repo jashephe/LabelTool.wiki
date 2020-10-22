@@ -1,19 +1,17 @@
 # Main Application Window
 
-[[/images/main_window.png|Main Application Window]]
+<img src="/jashephe/LabelTool/wiki/images/main_window.png" alt="Main Application Window" width="808" />
 
 # Welcome Screen
 
-[[/images/welcome.png|Welcome Screen]]
+<img src="/jashephe/LabelTool/wiki/images/welcome.png" alt="Welcome Screen" width="412" />
 
 # Menus
 
-[[/images/main_menu.png|Main Menu]]
-
-[[/images/dock.png|Dock Menu]]
+<p><img src="/jashephe/LabelTool/wiki/images/main_menu.png" alt="Main Menu" width="370" /></p>
+<p><img src="/jashephe/LabelTool/wiki/images/dock.png" alt="Dock Menu" width="226" /></p>
 
 # Preferences
 
-[[/images/prefs_general.png|General Preferences]]
-
-[[/images/prefs_printers.png|Printer Preferences]]
+<p><img src="/jashephe/LabelTool/wiki/images/prefs_general.png" alt="General Preferences" width="444" /></p>
+<p><img src="/jashephe/LabelTool/wiki/images/prefs_printers.png" alt="Printer Preferences" width="444" /></p>
