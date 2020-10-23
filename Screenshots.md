@@ -1,3 +1,7 @@
+# Application Icon
+
+<img src="/jashephe/LabelTool/wiki/images/icon.png" alt="LabelTool Icon" width="128" />
+
 # Main Application Window
 
 <img src="/jashephe/LabelTool/wiki/images/main_window.png" alt="Main Application Window" width="808" />
