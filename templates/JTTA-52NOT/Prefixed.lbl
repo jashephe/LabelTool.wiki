@@ -1,0 +1,49 @@
+{
+    "metadata": {
+        "version": 1,
+    },
+    "physicalProperties": {
+        "manufacturer": "LabTag",
+        "productName": "JTTA-52NOT",
+        "width": 488,
+        "height": 188
+    },
+    "elements": [
+        {
+            "type": "text",
+            "x": 195,
+            "y": 20,
+            "width": 215,
+            "height": 150,
+            "rotation": 0,
+            "value": "<span style=\"font-size: 18px; font-family: Arial;\">${initials} #{today}</span><br/><span style=\"font-size: 36px; font-weight: bold; font-family: Arial;\">${prefix}${number}</span><br/><span style=\"font-size: 20px; font-weight: bold; font-family: Arial;\">${details}</span><br/>"
+        },
+        {
+            "type": "text",
+            "x": 360,
+            "y": 120,
+            "width": 30,
+            "height": 30,
+            "rotation": 0,
+            "alignment": "centerMiddle",
+            "value": "<span style=\"font-size: 20px; font-family: Arial;\">$?{series}</span>"
+        },
+        {
+            "type": "barcode",
+            "x": 460,
+            "y": 42,
+            "rotation": 90,
+            "scale": 3,
+            "value": "#{uuid}"
+        },
+        {
+            "type": "text",
+            "x": 18,
+            "y": 28,
+            "width": 130,
+            "height": 130,
+            "alignment": "center",
+            "value": "<span style=\"font-size: 24px; font-family: Arial;\">${prefix}</span><br><span style=\"font-size: 42px; font-family: Arial; font-weight: bold;\">${number}</span>"
+        },
+    ]
+}
